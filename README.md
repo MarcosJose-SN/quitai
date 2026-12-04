@@ -222,7 +222,7 @@ Acesse `http://localhost:5174`. A porta 5174 é a liberada no CORS do backend.
 
 **Marcos José**
 
-[![GitHub](https://img.shields.io/badge/GitHub-MarcosJose-181717?style=flat&logo=github)](https://github.com/MarcosJose)
+[![GitHub](https://img.shields.io/badge/https://github.com/MarcosJose-SN-181717?style=flat&logo=github)](https://github.com/MarcosJose-SN)
 
 ---
 
